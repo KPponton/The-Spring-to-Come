@@ -42,3 +42,28 @@ tstc.1 = {
 		}
 	}
 }
+
+tstc.2 = {
+	type = country_event
+	placement = root
+
+	title = tstc.2.t
+	desc = tstc.2.d
+	flavor = tstc.2.f
+
+	duration = 3
+
+	trigger = {
+		# conditions under which this event can fire
+	}
+
+	immediate = {
+		# effects that run when the event fires
+	}
+
+	option = {
+		default_option = yes
+		name = tstc.2.a
+		# effects for this option
+	}
+}

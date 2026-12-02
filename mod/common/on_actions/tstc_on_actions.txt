@@ -1,7 +1,7 @@
-﻿on_game_start = {
+﻿on_game_started = {
 	on_actions = {
 		on_tstc_start
-		on_tstc_congress_poland_start
+        tstc_on_game_started
 	}
 }
 
@@ -14,7 +14,7 @@ on_tstc_start = {
 	}
 }
 
-on_tstc_congress_poland_start = {
+tstc_on_game_started = {
 	effect = {
 		tstc_fire_congress_poland_start_event = yes
 	}

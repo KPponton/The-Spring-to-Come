@@ -1,8 +1,4 @@
-﻿# What this does.
-# @scope country (root is the country affected)
-# @param EXAMPLE_PARAM describe each $PARAM$ the caller must pass
-
-tstc_fire_congress_poland_start_event = {
+﻿tstc_fire_congress_poland_start_event = {
 	if = {
 		limit = {
 			exists = c:POL
@@ -10,7 +6,7 @@ tstc_fire_congress_poland_start_event = {
 		c:POL = {
 			trigger_event = {
 				id = tstc.1
-				days = 1
+				days = 0
 			}
 		}
 	}
