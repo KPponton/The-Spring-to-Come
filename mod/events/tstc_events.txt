@@ -18,10 +18,14 @@ tstc.1 = {
 	desc = tstc.1.d
 	flavor = tstc.1.f
 
+	event_image = {
+		video = "votp_monarch_holding_court"
+	}
+
 	duration = 3
 
 	trigger = {
-		on_game_start = yes
+		this = c:POL
 	}
 
 	immediate = {
@@ -31,6 +35,10 @@ tstc.1 = {
 	option = {
 		default_option = yes
 		name = tstc.1.a
-		# effects for this option
+		add_modifier = {
+			name = tstc_modifiers.1
+			years = 5
+			is_decaying = yes
+		}
 	}
 }
