@@ -1,14 +1,21 @@
-﻿on_game_started = {
-    on_actions = {
-        on_tstc_start
-    }
-}
-on_tstc_start = {
-    effect = {
-        set_global_variable = {
-            name = tstc_is_loaded
-            value = yes
-        }
-    }
+﻿on_game_start = {
+	on_actions = {
+		on_tstc_start
+		on_tstc_congress_poland_start
+	}
 }
 
+on_tstc_start = {
+	effect = {
+		set_global_variable = {
+			name = tstc_is_loaded
+			value = yes
+		}
+	}
+}
+
+on_tstc_congress_poland_start = {
+	effect = {
+		tstc_fire_congress_poland_start_event = yes
+	}
+}
