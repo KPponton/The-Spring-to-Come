@@ -1,4 +1,6 @@
-﻿namespace = tstc_error_suppression
+﻿namespace = tstc
+
+namespace = tstc_error_suppression
 
 tstc_error_suppression.0001 = {
   hidden = yes
@@ -6,4 +8,29 @@ tstc_error_suppression.0001 = {
   trigger = {
     exists = global_var:tstc_is_loaded
   }
+}
+
+tstc.1 = {
+	type = country_event
+	placement = root
+
+	title = tstc.1.t
+	desc = tstc.1.d
+	flavor = tstc.1.f
+
+	duration = 3
+
+	trigger = {
+		# conditions under which this event can fire
+	}
+
+	immediate = {
+		# effects that run when the event fires
+	}
+
+	option = {
+		default_option = yes
+		name = tstc.1.a
+		# effects for this option
+	}
 }
