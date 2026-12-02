@@ -1,0 +1,5 @@
+﻿# What this checks.
+# @scope country (root is the country tested)
+the_spring_to_come_trigger = {
+	# conditions here
+}
