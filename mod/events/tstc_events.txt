@@ -1,0 +1,9 @@
+﻿namespace = tstc_error_suppression
+
+tstc_error_suppression.0001 = {
+  hidden = yes
+  orphan = yes
+  trigger = {
+    exists = global_var:tstc_is_loaded
+  }
+}
