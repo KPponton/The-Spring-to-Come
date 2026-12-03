@@ -36,10 +36,26 @@ tstc.1 = {
 		default_option = yes
 		name = tstc.1.a
 		add_modifier = {
-			name = tstc_modifiers.1
-			years = 5
-			is_decaying = yes
+			name = tstc_polin_tier_1
+			is_decaying = no
 		}
+		add_modifier = {
+			name = tstc_warsaw_confederacy_tier_1
+			is_decaying = no
+		}
+		add_modifier = {
+			name = tstc_enlightenment_tier_1
+			is_decaying = no
+		}
+		add_modifier = {
+			name = tstc_crossroads_tier_1
+			is_decaying = no
+		}
+		add_modifier = {
+			name = tstc_nation_hope_tier_1
+			is_decaying = no
+		}
+
 	}
 }
 

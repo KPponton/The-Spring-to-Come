@@ -11,4 +11,223 @@
 		}
 	}
 }
+
+# === POLIN ===
+tstc_refresh_polin_modifier = {
+	remove_modifier = tstc_polin_tier_1
+	remove_modifier = tstc_polin_tier_2
+	remove_modifier = tstc_polin_tier_3
+
+	if = {
+		limit = {
+			has_variable = tstc_polin_tier
+			var:tstc_polin_tier = 1
+		}
+		add_modifier = tstc_polin_tier_1
+	}
+	else_if = {
+		limit = {
+			has_variable = tstc_polin_tier
+			var:tstc_polin_tier = 2
+		}
+		add_modifier = tstc_polin_tier_2
+	}
+	else_if = {
+		limit = {
+			has_variable = tstc_polin_tier
+			var:tstc_polin_tier >= 3
+		}
+		add_modifier = tstc_polin_tier_3
+		if = {
+			limit = {
+				NOT = { cu:ashkenazi = { is_primary_culture_of = root } }
+			}
+			add_primary_culture = cu:ashkenazi
+		}
+	}
+}
+
+tstc_advance_polin_tier = {
+	if = {
+		limit = { NOT = { has_variable = tstc_polin_tier } }
+		set_variable = { name = tstc_polin_tier value = 1 }
+	}
+	else_if = {
+		limit = { var:tstc_polin_tier < 3 }
+		change_variable = { name = tstc_polin_tier add = 1 }
+	}
+	tstc_refresh_polin_modifier = yes
+}
+
+# === LEGACY OF WARSAW CONFEDERACY ===
+tstc_refresh_warsaw_confederacy_modifier = {
+	remove_modifier = tstc_warsaw_confederacy_tier_1
+	remove_modifier = tstc_warsaw_confederacy_tier_2
+	remove_modifier = tstc_warsaw_confederacy_tier_3
+
+	if = {
+		limit = {
+			has_variable = tstc_warsaw_confederacy_tier
+			var:tstc_warsaw_confederacy_tier = 1
+		}
+		add_modifier = tstc_warsaw_confederacy_tier_1
+	}
+	else_if = {
+		limit = {
+			has_variable = tstc_warsaw_confederacy_tier
+			var:tstc_warsaw_confederacy_tier = 2
+		}
+		add_modifier = tstc_warsaw_confederacy_tier_2
+	}
+	else_if = {
+		limit = {
+			has_variable = tstc_warsaw_confederacy_tier
+			var:tstc_warsaw_confederacy_tier >= 3
+		}
+		add_modifier = tstc_warsaw_confederacy_tier_3
+	}
+}
+
+tstc_advance_warsaw_confederacy_tier = {
+	if = {
+		limit = { NOT = { has_variable = tstc_warsaw_confederacy_tier } }
+		set_variable = { name = tstc_warsaw_confederacy_tier value = 1 }
+	}
+	else_if = {
+		limit = { var:tstc_warsaw_confederacy_tier < 3 }
+		change_variable = { name = tstc_warsaw_confederacy_tier add = 1 }
+	}
+	tstc_refresh_warsaw_confederacy_modifier = yes
+}
+
+# === HEIRS OF ENLIGHTENMENT ===
+tstc_refresh_enlightenment_modifier = {
+	remove_modifier = tstc_enlightenment_tier_1
+	remove_modifier = tstc_enlightenment_tier_2
+	remove_modifier = tstc_enlightenment_tier_3
+
+	if = {
+		limit = {
+			has_variable = tstc_enlightenment_tier
+			var:tstc_enlightenment_tier = 1
+		}
+		add_modifier = tstc_enlightenment_tier_1
+	}
+	else_if = {
+		limit = {
+			has_variable = tstc_enlightenment_tier
+			var:tstc_enlightenment_tier = 2
+		}
+		add_modifier = tstc_enlightenment_tier_2
+	}
+	else_if = {
+		limit = {
+			has_variable = tstc_enlightenment_tier
+			var:tstc_enlightenment_tier >= 3
+		}
+		add_modifier = tstc_enlightenment_tier_3
+	}
+}
+
+tstc_advance_enlightenment_tier = {
+	if = {
+		limit = { NOT = { has_variable = tstc_enlightenment_tier } }
+		set_variable = { name = tstc_enlightenment_tier value = 1 }
+	}
+	else_if = {
+		limit = { var:tstc_enlightenment_tier < 3 }
+		change_variable = { name = tstc_enlightenment_tier add = 1 }
+	}
+	tstc_refresh_enlightenment_modifier = yes
+}
+
+# === CROSSROADS OF EUROPE ===
+tstc_refresh_crossroads_modifier = {
+	remove_modifier = tstc_crossroads_tier_1
+	remove_modifier = tstc_crossroads_tier_2
+	remove_modifier = tstc_crossroads_tier_3
+
+	if = {
+		limit = {
+			has_variable = tstc_crossroads_tier
+			var:tstc_crossroads_tier = 1
+		}
+		add_modifier = tstc_crossroads_tier_1
+	}
+	else_if = {
+		limit = {
+			has_variable = tstc_crossroads_tier
+			var:tstc_crossroads_tier = 2
+		}
+		add_modifier = tstc_crossroads_tier_2
+	}
+	else_if = {
+		limit = {
+			has_variable = tstc_crossroads_tier
+			var:tstc_crossroads_tier >= 3
+		}
+		add_modifier = tstc_crossroads_tier_3
+	}
+}
+
+tstc_advance_crossroads_tier = {
+	if = {
+		limit = { NOT = { has_variable = tstc_crossroads_tier } }
+		set_variable = { name = tstc_crossroads_tier value = 1 }
+	}
+	else_if = {
+		limit = { var:tstc_crossroads_tier < 3 }
+		change_variable = { name = tstc_crossroads_tier add = 1 }
+	}
+	tstc_refresh_crossroads_modifier = yes
+}
+
+# === NADZIEJA NARODU (PRZEDWIOŚNIE) ===
+tstc_refresh_nation_hope_modifier = {
+	remove_modifier = tstc_nation_hope_tier_1
+	remove_modifier = tstc_nation_hope_tier_2
+	remove_modifier = tstc_nation_hope_tier_3
+	remove_modifier = tstc_nation_hope_tier_4
+
+	if = {
+		limit = {
+			has_variable = tstc_hope_tier
+			var:tstc_hope_tier = 1
+		}
+		add_modifier = tstc_nation_hope_tier_1
+	}
+	else_if = {
+		limit = {
+			has_variable = tstc_hope_tier
+			var:tstc_hope_tier = 2
+		}
+		add_modifier = tstc_nation_hope_tier_2
+	}
+	else_if = {
+		limit = {
+			has_variable = tstc_hope_tier
+			var:tstc_hope_tier = 3
+		}
+		add_modifier = tstc_nation_hope_tier_3
+	}
+	else_if = {
+		limit = {
+			has_variable = tstc_hope_tier
+			var:tstc_hope_tier >= 4
+		}
+		add_modifier = tstc_nation_hope_tier_4
+	}
+}
+
+tstc_advance_nation_hope_tier = {
+	if = {
+		limit = { NOT = { has_variable = tstc_hope_tier } }
+		set_variable = { name = tstc_hope_tier value = 1 }
+	}
+	else_if = {
+		limit = { var:tstc_hope_tier < 4 }
+		change_variable = { name = tstc_hope_tier add = 1 }
+	}
+	tstc_refresh_nation_hope_modifier = yes
+}
 	
