@@ -121,10 +121,8 @@ je_tstc_lcr_polin_1 = {
 		effect = {
 			set_variable = { name = tstc_polin_tier value = 2 }
 			change_variable = { name = tstc_lcr_steps_completed add = 1 }
+			custom_tooltip = je_tstc_lcr_polin_1_upgrade_tt
 			add_journal_entry = { type = je_tstc_lcr_polin_2 }
-			show_as_tooltip = {
-				add_modifier = { name = tstc_polin_tier_2_mod }
-			}
 		}
 	}
 }
@@ -162,10 +160,8 @@ je_tstc_lcr_polin_2 = {
 		effect = {
 			set_variable = { name = tstc_polin_tier value = 3 }
 			change_variable = { name = tstc_lcr_steps_completed add = 1 }
+			custom_tooltip = je_tstc_lcr_polin_2_upgrade_tt
 			add_journal_entry = { type = je_tstc_lcr_polin_3 }
-			show_as_tooltip = {
-				add_modifier = { name = tstc_polin_tier_3_mod }
-			}
 		}
 	}
 }
@@ -200,10 +196,8 @@ je_tstc_lcr_polin_3 = {
 		effect = {
 			set_variable = { name = tstc_polin_tier value = 4 }
 			change_variable = { name = tstc_lcr_steps_completed add = 1 }
+			custom_tooltip = je_tstc_lcr_polin_3_upgrade_tt
 			add_journal_entry = { type = je_tstc_lcr_polin_4 }
-			show_as_tooltip = {
-				add_modifier = { name = tstc_polin_tier_4_mod }
-			}
 		}
 	}
 }
@@ -263,10 +257,8 @@ je_tstc_lcr_warsaw_confederacy_1 = {
 		effect = {
 			set_variable = { name = tstc_warsaw_confederacy_tier value = 2 }
 			change_variable = { name = tstc_lcr_steps_completed add = 1 }
+			custom_tooltip = je_tstc_lcr_wc_1_upgrade_tt
 			add_journal_entry = { type = je_tstc_lcr_warsaw_confederacy_2 }
-			show_as_tooltip = {
-				add_modifier = { name = tstc_warsaw_confederacy_tier_2_mod }
-			}
 		}
 	}
 }
@@ -301,10 +293,8 @@ je_tstc_lcr_warsaw_confederacy_2 = {
 		effect = {
 			set_variable = { name = tstc_warsaw_confederacy_tier value = 3 }
 			change_variable = { name = tstc_lcr_steps_completed add = 1 }
+			custom_tooltip = je_tstc_lcr_wc_2_upgrade_tt
 			add_journal_entry = { type = je_tstc_lcr_warsaw_confederacy_3 }
-			show_as_tooltip = {
-				add_modifier = { name = tstc_warsaw_confederacy_tier_3_mod }
-			}
 		}
 	}
 }
@@ -336,10 +326,8 @@ je_tstc_lcr_warsaw_confederacy_3 = {
 		effect = {
 			set_variable = { name = tstc_warsaw_confederacy_tier value = 4 }
 			change_variable = { name = tstc_lcr_steps_completed add = 1 }
+			custom_tooltip = je_tstc_lcr_wc_3_upgrade_tt
 			add_journal_entry = { type = je_tstc_lcr_warsaw_confederacy_4 }
-			show_as_tooltip = {
-				add_modifier = { name = tstc_warsaw_confederacy_tier_4_mod }
-			}
 		}
 	}
 }

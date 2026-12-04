@@ -9,7 +9,7 @@
  tstc.2.f: "tstc.2 flavor text"
  tstc.2.a: "Option text"
 
- # === GRUPA I WIDŻET GUI ===
+# === GRUPA I WIDŻET GUI ===
  je_group_tstc_legacy_crowned_republic: "Legacy of the Crowned Republic"
  je_tstc_lcr_subentries_header: "Pillars of the Commonwealth:"
 
@@ -23,6 +23,14 @@
  tstc_warsaw_confederacy_tier_2_mod: "Warsaw Confederacy (Tier II)"
  tstc_warsaw_confederacy_tier_3_mod: "Warsaw Confederacy (Tier III)"
  tstc_warsaw_confederacy_tier_4_mod: "Warsaw Confederacy (Tier IV)"
+
+ # === OPISY ULEPSZEŃ POD ADVANCEMENT REWARDS ===
+ je_tstc_lcr_polin_1_upgrade_tt: "Upgrades the #bold Polin#! modifier to #bold Tier II#! (+10% Loyalists from Legitimacy, +10% Assimilation)"
+ je_tstc_lcr_polin_2_upgrade_tt: "Upgrades the #bold Polin#! modifier to #bold Tier III#! (+15% Loyalists from Legitimacy, +15% Assimilation, +5% Prestige)"
+ je_tstc_lcr_polin_3_upgrade_tt: "Upgrades the #bold Polin#! modifier to #bold Tier IV#! (+25% Loyalists from Legitimacy, +25% Assimilation, +10% Prestige)"
+ je_tstc_lcr_wc_1_upgrade_tt: "Upgrades the #bold Warsaw Confederacy#! modifier to #bold Tier II#! (-10% Radicals from Legitimacy, +5 Legitimacy)"
+ je_tstc_lcr_wc_2_upgrade_tt: "Upgrades the #bold Warsaw Confederacy#! modifier to #bold Tier III#! (-15% Radicals from Legitimacy, +10 Legitimacy, +5% Authority)"
+ je_tstc_lcr_wc_3_upgrade_tt: "Upgrades the #bold Warsaw Confederacy#! modifier to #bold Tier IV#! (-25% Radicals from Legitimacy, +15 Legitimacy, +10% Authority)"
 
  # === NAGŁÓWKI OUTCOME ===
  je_tstc_lcr_completion_header: "#header Requirements to Complete Legacy:#!\n "
