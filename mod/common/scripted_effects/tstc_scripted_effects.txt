@@ -11,105 +11,36 @@
 		}
 	}
 }
-# Initializes variables and Tier I starting modifiers
+############################################################
+# LEGACY OF THE CROWNED REPUBLIC — SCRIPTED EFFECTS
+############################################################
+
 tstc_lcr_init_effect = {
 	if = {
-		limit = { NOT = { has_variable = tstc_lcr_progress_var } }
-		set_variable = {
-			name = tstc_lcr_progress_var
-			value = 0
-		}
-	}
-	if = {
 		limit = { NOT = { has_variable = tstc_polin_tier } }
-		set_variable = {
-			name = tstc_polin_tier
-			value = 1
-		}
-		add_modifier = tstc_polin_tier_1
+		set_variable = { name = tstc_polin_tier value = 1 }
 	}
 	if = {
-		limit = { NOT = { has_variable = tstc_wc_tier } }
-		set_variable = {
-			name = tstc_wc_tier
-			value = 1
-		}
-		add_modifier = tstc_warsaw_confederacy_tier_1
+		limit = { NOT = { has_variable = tstc_warsaw_confederacy_tier } }
+		set_variable = { name = tstc_warsaw_confederacy_tier value = 1 }
 	}
-}
-
-# Increments main progress bar by 1
-tstc_lcr_increment_progress_effect = {
-	change_variable = {
-		name = tstc_lcr_progress_var
-		add = 1
-	}
-}
-
-# Advances Polin from Tier 1 -> 2 -> 3 -> 4
-tstc_advance_polin_effect = {
 	if = {
-		limit = { var:tstc_polin_tier == 1 }
-		custom_tooltip = tstc_polin_tier_2_reward_tt
-		hidden_effect = {
-			set_variable = { name = tstc_polin_tier value = 2 }
-			remove_modifier = tstc_polin_tier_1
-			add_modifier = tstc_polin_tier_2
-			tstc_lcr_increment_progress_effect = yes
-		}
+		limit = { NOT = { has_variable = tstc_lcr_steps_completed } }
+		set_variable = { name = tstc_lcr_steps_completed value = 0 }
 	}
-	else_if = {
-		limit = { var:tstc_polin_tier == 2 }
-		custom_tooltip = tstc_polin_tier_3_reward_tt
-		hidden_effect = {
-			set_variable = { name = tstc_polin_tier value = 3 }
-			remove_modifier = tstc_polin_tier_2
-			add_modifier = tstc_polin_tier_3
-			tstc_lcr_increment_progress_effect = yes
-		}
-	}
-	else_if = {
-		limit = { var:tstc_polin_tier == 3 }
-		custom_tooltip = tstc_polin_tier_4_reward_tt
-		hidden_effect = {
-			set_variable = { name = tstc_polin_tier value = 4 }
-			remove_modifier = tstc_polin_tier_3
-			add_modifier = tstc_polin_tier_4
-			tstc_lcr_increment_progress_effect = yes
-		}
-	}
-}
 
-# Advances Warsaw Confederacy from Tier 1 -> 2 -> 3 -> 4
-tstc_advance_warsaw_confederacy_effect = {
 	if = {
-		limit = { var:tstc_wc_tier == 1 }
-		custom_tooltip = tstc_wc_tier_2_reward_tt
-		hidden_effect = {
-			set_variable = { name = tstc_wc_tier value = 2 }
-			remove_modifier = tstc_warsaw_confederacy_tier_1
-			add_modifier = tstc_warsaw_confederacy_tier_2
-			tstc_lcr_increment_progress_effect = yes
+		limit = {
+			NOT = { has_journal_entry = je_tstc_lcr_polin_1 }
+			var:tstc_polin_tier = 1
 		}
+		add_journal_entry = { type = je_tstc_lcr_polin_1 }
 	}
-	else_if = {
-		limit = { var:tstc_wc_tier == 2 }
-		custom_tooltip = tstc_wc_tier_3_reward_tt
-		hidden_effect = {
-			set_variable = { name = tstc_wc_tier value = 3 }
-			remove_modifier = tstc_warsaw_confederacy_tier_2
-			add_modifier = tstc_warsaw_confederacy_tier_3
-			tstc_lcr_increment_progress_effect = yes
+	if = {
+		limit = {
+			NOT = { has_journal_entry = je_tstc_lcr_warsaw_confederacy_1 }
+			var:tstc_warsaw_confederacy_tier = 1
 		}
-	}
-	else_if = {
-		limit = { var:tstc_wc_tier == 3 }
-		custom_tooltip = tstc_wc_tier_4_reward_tt
-		hidden_effect = {
-			set_variable = { name = tstc_wc_tier value = 4 }
-			remove_modifier = tstc_warsaw_confederacy_tier_3
-			add_modifier = tstc_warsaw_confederacy_tier_4
-			tstc_lcr_increment_progress_effect = yes
-		}
+		add_journal_entry = { type = je_tstc_lcr_warsaw_confederacy_1 }
 	}
 }

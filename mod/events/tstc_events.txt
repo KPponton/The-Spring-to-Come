@@ -28,9 +28,9 @@ tstc.1 = {
 		this = c:POL
 	}
 
-	immediate = {
-		
-}
+	immediate = {		
+		#
+	}
 
 	option = {
 		default_option = yes

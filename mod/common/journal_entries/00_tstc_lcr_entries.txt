@@ -24,33 +24,7 @@ je_tstc_lcr_overview = {
 	}
 
 	immediate = {
-		if = {
-			limit = { NOT = { has_variable = tstc_polin_tier } }
-			set_variable = { name = tstc_polin_tier value = 1 }
-		}
-		if = {
-			limit = { NOT = { has_variable = tstc_warsaw_confederacy_tier } }
-			set_variable = { name = tstc_warsaw_confederacy_tier value = 1 }
-		}
-		if = {
-			limit = { NOT = { has_variable = tstc_lcr_steps_completed } }
-			set_variable = { name = tstc_lcr_steps_completed value = 0 }
-		}
-
-		if = {
-			limit = {
-				NOT = { has_journal_entry = je_tstc_lcr_polin_1 }
-				var:tstc_polin_tier = 1
-			}
-			add_journal_entry = { type = je_tstc_lcr_polin_1 }
-		}
-		if = {
-			limit = {
-				NOT = { has_journal_entry = je_tstc_lcr_warsaw_confederacy_1 }
-				var:tstc_warsaw_confederacy_tier = 1
-			}
-			add_journal_entry = { type = je_tstc_lcr_warsaw_confederacy_1 }
-		}
+		tstc_lcr_init_effect = yes
 	}
 
 	current_value = {
@@ -119,10 +93,15 @@ je_tstc_lcr_polin_1 = {
 		}
 
 		effect = {
-			set_variable = { name = tstc_polin_tier value = 2 }
-			change_variable = { name = tstc_lcr_steps_completed add = 1 }
-			custom_tooltip = je_tstc_lcr_polin_1_upgrade_tt
-			add_journal_entry = { type = je_tstc_lcr_polin_2 }
+			custom_tooltip = {
+				text = je_tstc_lcr_polin_1_upgrade_tt
+				set_variable = { name = tstc_polin_tier value = 2 }
+				change_variable = { name = tstc_lcr_steps_completed add = 1 }
+				if = {
+					limit = { NOT = { has_journal_entry = je_tstc_lcr_polin_2 } }
+					add_journal_entry = { type = je_tstc_lcr_polin_2 }
+				}
+			}
 		}
 	}
 }
@@ -158,10 +137,15 @@ je_tstc_lcr_polin_2 = {
 		}
 
 		effect = {
-			set_variable = { name = tstc_polin_tier value = 3 }
-			change_variable = { name = tstc_lcr_steps_completed add = 1 }
-			custom_tooltip = je_tstc_lcr_polin_2_upgrade_tt
-			add_journal_entry = { type = je_tstc_lcr_polin_3 }
+			custom_tooltip = {
+				text = je_tstc_lcr_polin_2_upgrade_tt
+				set_variable = { name = tstc_polin_tier value = 3 }
+				change_variable = { name = tstc_lcr_steps_completed add = 1 }
+				if = {
+					limit = { NOT = { has_journal_entry = je_tstc_lcr_polin_3 } }
+					add_journal_entry = { type = je_tstc_lcr_polin_3 }
+				}
+			}
 		}
 	}
 }
@@ -194,10 +178,15 @@ je_tstc_lcr_polin_3 = {
 		}
 
 		effect = {
-			set_variable = { name = tstc_polin_tier value = 4 }
-			change_variable = { name = tstc_lcr_steps_completed add = 1 }
-			custom_tooltip = je_tstc_lcr_polin_3_upgrade_tt
-			add_journal_entry = { type = je_tstc_lcr_polin_4 }
+			custom_tooltip = {
+				text = je_tstc_lcr_polin_3_upgrade_tt
+				set_variable = { name = tstc_polin_tier value = 4 }
+				change_variable = { name = tstc_lcr_steps_completed add = 1 }
+				if = {
+					limit = { NOT = { has_journal_entry = je_tstc_lcr_polin_4 } }
+					add_journal_entry = { type = je_tstc_lcr_polin_4 }
+				}
+			}
 		}
 	}
 }
@@ -255,10 +244,15 @@ je_tstc_lcr_warsaw_confederacy_1 = {
 		}
 
 		effect = {
-			set_variable = { name = tstc_warsaw_confederacy_tier value = 2 }
-			change_variable = { name = tstc_lcr_steps_completed add = 1 }
-			custom_tooltip = je_tstc_lcr_wc_1_upgrade_tt
-			add_journal_entry = { type = je_tstc_lcr_warsaw_confederacy_2 }
+			custom_tooltip = {
+				text = je_tstc_lcr_wc_1_upgrade_tt
+				set_variable = { name = tstc_warsaw_confederacy_tier value = 2 }
+				change_variable = { name = tstc_lcr_steps_completed add = 1 }
+				if = {
+					limit = { NOT = { has_journal_entry = je_tstc_lcr_warsaw_confederacy_2 } }
+					add_journal_entry = { type = je_tstc_lcr_warsaw_confederacy_2 }
+				}
+			}
 		}
 	}
 }
@@ -291,10 +285,15 @@ je_tstc_lcr_warsaw_confederacy_2 = {
 		}
 
 		effect = {
-			set_variable = { name = tstc_warsaw_confederacy_tier value = 3 }
-			change_variable = { name = tstc_lcr_steps_completed add = 1 }
-			custom_tooltip = je_tstc_lcr_wc_2_upgrade_tt
-			add_journal_entry = { type = je_tstc_lcr_warsaw_confederacy_3 }
+			custom_tooltip = {
+				text = je_tstc_lcr_wc_2_upgrade_tt
+				set_variable = { name = tstc_warsaw_confederacy_tier value = 3 }
+				change_variable = { name = tstc_lcr_steps_completed add = 1 }
+				if = {
+					limit = { NOT = { has_journal_entry = je_tstc_lcr_warsaw_confederacy_3 } }
+					add_journal_entry = { type = je_tstc_lcr_warsaw_confederacy_3 }
+				}
+			}
 		}
 	}
 }
@@ -324,10 +323,15 @@ je_tstc_lcr_warsaw_confederacy_3 = {
 		}
 
 		effect = {
-			set_variable = { name = tstc_warsaw_confederacy_tier value = 4 }
-			change_variable = { name = tstc_lcr_steps_completed add = 1 }
-			custom_tooltip = je_tstc_lcr_wc_3_upgrade_tt
-			add_journal_entry = { type = je_tstc_lcr_warsaw_confederacy_4 }
+			custom_tooltip = {
+				text = je_tstc_lcr_wc_3_upgrade_tt
+				set_variable = { name = tstc_warsaw_confederacy_tier value = 4 }
+				change_variable = { name = tstc_lcr_steps_completed add = 1 }
+				if = {
+					limit = { NOT = { has_journal_entry = je_tstc_lcr_warsaw_confederacy_4 } }
+					add_journal_entry = { type = je_tstc_lcr_warsaw_confederacy_4 }
+				}
+			}
 		}
 	}
 }
