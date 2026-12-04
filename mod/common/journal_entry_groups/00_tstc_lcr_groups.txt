@@ -1,5 +1,5 @@
 ﻿je_group_tstc_legacy_crowned_republic = {
 	context = country
-	illustration = "gfx/interface/illustrations/journal/je_group_illu_default.dds"
+	illustration = "gfx/interface/illustrations/journal/game_obj_illu_economic_dominance.dds"
 	themed = yes
 }

@@ -24,18 +24,15 @@
  tstc_warsaw_confederacy_tier_3_mod: "Warsaw Confederacy (Tier III)"
  tstc_warsaw_confederacy_tier_4_mod: "Warsaw Confederacy (Tier IV)"
 
- # === OPISY ULEPSZEŃ POD ADVANCEMENT REWARDS ===
- je_tstc_lcr_polin_1_upgrade_tt: "Upgrades the #bold Polin#! modifier to #bold Tier II#! (+10% Loyalists from Legitimacy, +10% Assimilation)"
- je_tstc_lcr_polin_2_upgrade_tt: "Upgrades the #bold Polin#! modifier to #bold Tier III#! (+15% Loyalists from Legitimacy, +15% Assimilation, +5% Prestige)"
- je_tstc_lcr_polin_3_upgrade_tt: "Upgrades the #bold Polin#! modifier to #bold Tier IV#! (+25% Loyalists from Legitimacy, +25% Assimilation, +10% Prestige)"
- je_tstc_lcr_wc_1_upgrade_tt: "Upgrades the #bold Warsaw Confederacy#! modifier to #bold Tier II#! (-10% Radicals from Legitimacy, +5 Legitimacy)"
- je_tstc_lcr_wc_2_upgrade_tt: "Upgrades the #bold Warsaw Confederacy#! modifier to #bold Tier III#! (-15% Radicals from Legitimacy, +10 Legitimacy, +5% Authority)"
- je_tstc_lcr_wc_3_upgrade_tt: "Upgrades the #bold Warsaw Confederacy#! modifier to #bold Tier IV#! (-25% Radicals from Legitimacy, +15 Legitimacy, +10% Authority)"
-
- # === NAGŁÓWKI OUTCOME ===
+ # === NAGŁÓWKI OUTCOME Z OPISAMI ULEPSZEŃ ===
  je_tstc_lcr_completion_header: "#header Requirements to Complete Legacy:#!\n "
  je_tstc_pillar_advance_header: "#header Requirements to Advance Pillar:#!\n "
- je_tstc_pillar_advance_effect_header: "#header Advancement Rewards:#!\n "
+ je_tstc_lcr_polin_1_effect_header: "#header Advancement Rewards:#!\n  • Upgrades #bold Polin#! to #bold Tier II#! (#p +10%#! Loyalists from Legitimacy, #p +10%#! Assimilation)"
+ je_tstc_lcr_polin_2_effect_header: "#header Advancement Rewards:#!\n  • Upgrades #bold Polin#! to #bold Tier III#! (#p +15%#! Loyalists from Legitimacy, #p +15%#! Assimilation, #p +5%#! Prestige)"
+ je_tstc_lcr_polin_3_effect_header: "#header Advancement Rewards:#!\n  • Upgrades #bold Polin#! to #bold Tier IV#! (#p +25%#! Loyalists from Legitimacy, #p +25%#! Assimilation, #p +10%#! Prestige)"
+ je_tstc_lcr_wc_1_effect_header: "#header Advancement Rewards:#!\n  • Upgrades #bold Warsaw Confederacy#! to #bold Tier II#! (#p -10%#! Radicals from Legitimacy, #p +5#! Legitimacy)"
+ je_tstc_lcr_wc_2_effect_header: "#header Advancement Rewards:#!\n  • Upgrades #bold Warsaw Confederacy#! to #bold Tier III#! (#p -15%#! Radicals from Legitimacy, #p +10#! Legitimacy, #p +5%#! Authority)"
+ je_tstc_lcr_wc_3_effect_header: "#header Advancement Rewards:#!\n  • Upgrades #bold Warsaw Confederacy#! to #bold Tier IV#! (#p -25%#! Radicals from Legitimacy, #p +15#! Legitimacy, #p +10%#! Authority)"
 
  # === GŁÓWNY WPIS (OVERVIEW) ===
  je_tstc_lcr_overview: "Legacy of the Crowned Republic"
