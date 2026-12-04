@@ -8,23 +8,71 @@
  tstc.2.d: "tstc.2 description"
  tstc.2.f: "tstc.2 flavor text"
  tstc.2.a: "Option text"
- tstc_polin_tier_1: "Polin: Paradisus Judaeorum (I)"
- tstc_polin_tier_2: "Polin: Assimilation and Commerce (II)"
- tstc_polin_tier_3: "Polin: Civic Equality (III)"
- tstc_warsaw_confederacy_tier_1: "Legacy of the Warsaw Confederacy (I)"
- tstc_warsaw_confederacy_tier_2: "Legacy of the Warsaw Confederacy (II)"
- tstc_warsaw_confederacy_tier_3: "Legacy of the Warsaw Confederacy (III)"
- tstc_enlightenment_tier_1: "Heirs of the Enlightenment (I)"
- tstc_enlightenment_tier_2: "Heirs of the Enlightenment (II)"
- tstc_enlightenment_tier_3: "Heirs of the Enlightenment (III)"
- tstc_crossroads_tier_1: "Crossroads of Europe (I)"
- tstc_crossroads_tier_2: "Crossroads of Europe (II)"
- tstc_crossroads_tier_3: "Crossroads of Europe (III)"
- tstc_nation_hope_tier_1: "Spark of National Hope (I)"
- tstc_nation_hope_tier_2: "Growing National Hope (II)"
- tstc_nation_hope_tier_3: "Awakened National Hope (III)"
- tstc_nation_hope_tier_4: "Unbreakable National Hope (IV)"
- tstc_nicholas_iron_grip: "Iron Grip of Nicholas I"
- tstc_russification_pressure: "Russification Pressure"
- tstc_polonia_agitation: "Great Emigration Agitation"
- tstc_eternal_winter_despair: "Eternal Winter"
+
+ # === GRUPA I WIDŻET GUI ===
+ je_group_tstc_legacy_crowned_republic: "Legacy of the Crowned Republic"
+ je_tstc_lcr_subentries_header: "Pillars of the Commonwealth:"
+
+ # === MODYFIKATORY ===
+ tstc_lcr_restored_mod: "Legacy of the Crowned Republic Restored"
+ tstc_polin_tier_1_mod: "Polin (Tier I)"
+ tstc_polin_tier_2_mod: "Polin (Tier II)"
+ tstc_polin_tier_3_mod: "Polin (Tier III)"
+ tstc_polin_tier_4_mod: "Polin (Tier IV)"
+ tstc_warsaw_confederacy_tier_1_mod: "Warsaw Confederacy (Tier I)"
+ tstc_warsaw_confederacy_tier_2_mod: "Warsaw Confederacy (Tier II)"
+ tstc_warsaw_confederacy_tier_3_mod: "Warsaw Confederacy (Tier III)"
+ tstc_warsaw_confederacy_tier_4_mod: "Warsaw Confederacy (Tier IV)"
+
+ # === NAGŁÓWKI OUTCOME ===
+ je_tstc_lcr_completion_header: "#header Requirements to Complete Legacy:#!\n "
+ je_tstc_pillar_advance_header: "#header Requirements to Advance Pillar:#!\n "
+ je_tstc_pillar_advance_effect_header: "#header Advancement Rewards:#!\n "
+
+ # === GŁÓWNY WPIS (OVERVIEW) ===
+ je_tstc_lcr_overview: "Legacy of the Crowned Republic"
+ je_tstc_lcr_overview_reason: "Though the Polish-Lithuanian Commonwealth has been erased from the map of Europe, its constitutional, cultural, and social foundations endure in the memory of generations. Select each pillar below to inspect its current status and advance it to the next tier."
+ je_tstc_lcr_overview_status: "Manage the foundational pillars of the Crowned Republic."
+ je_tstc_lcr_overview_progress: "Advancing the Commonwealth's Pillars"
+ je_tstc_lcr_overview_completed_desc: "Through perseverance and reform, the constitutional and pluralistic heritage of the Crowned Republic has been fully restored as the bedrock of the modern Polish state."
+ je_tstc_lcr_both_pillars_tier_4_tt: "Both #bold Polin#! and the #bold Warsaw Confederacy#! have reached Tier IV"
+
+ # === FILAR 1: POLIN (TIERS I - IV) ===
+ je_tstc_lcr_polin_1: "Polin (Tier I)"
+ je_tstc_lcr_polin_1_reason: "For centuries, the Commonwealth served as a sanctuary for European Jewry. Under foreign partition, discriminatory restrictions and economic marginalization threaten this shared heritage."
+ je_tstc_lcr_polin_1_status: "Securing basic legal protections and educational access for the Jewish population."
+ je_tstc_lcr_polin_1_completed_desc: "The first steps toward dismantling discriminatory barriers have been taken, laying the groundwork for civic integration."
+
+ je_tstc_lcr_polin_2: "Polin (Tier II)"
+ je_tstc_lcr_polin_2_reason: "With initial legal restrictions lifted, Jewish merchants, artisans, and scholars are poised to contribute to the nation's economic and intellectual renewal."
+ je_tstc_lcr_polin_2_status: "Expanding cultural acceptance and public education."
+ je_tstc_lcr_polin_2_completed_desc: "Cultural exclusion has given way to broader civic participation and growing prosperity among Jewish communities."
+
+ je_tstc_lcr_polin_3: "Polin (Tier III)"
+ je_tstc_lcr_polin_3_reason: "Full civic equality requires enshrining multicultural protections into the fundamental laws of the realm."
+ je_tstc_lcr_polin_3_status: "Advancing toward full legal and cultural equality."
+ je_tstc_lcr_polin_3_completed_desc: "The spirit of Paradisus Judaeorum lives anew—Jewish citizens stand as equal partners in the restored Commonwealth."
+
+ je_tstc_lcr_polin_4: "Polin (Tier IV)"
+ je_tstc_lcr_polin_4_reason: "The heritage of Polin has reached its highest expression, uniting civic equality with flourishing cultural and economic life."
+ je_tstc_lcr_polin_4_status: "Maximum Tier Reached — Polin fully restored."
+
+ # === FILAR 2: WARSAW CONFEDERACY (TIERS I - IV) ===
+ je_tstc_lcr_warsaw_confederacy_1: "Warsaw Confederacy (Tier I)"
+ je_tstc_lcr_warsaw_confederacy_1_reason: "The 1573 Warsaw Confederation established religious peace across the Commonwealth while Europe burned in confessional wars. Restoring this tradition begins with ending state religious coercion."
+ je_tstc_lcr_warsaw_confederacy_1_status: "Moving away from religious exclusivism toward freedom of conscience."
+ je_tstc_lcr_warsaw_confederacy_1_completed_desc: "Freedom of conscience has been reaffirmed, curbing religious persecution across the realm."
+
+ je_tstc_lcr_warsaw_confederacy_2: "Warsaw Confederacy (Tier II)"
+ je_tstc_lcr_warsaw_confederacy_2_reason: "True religious peace requires embedding Enlightenment ideals of civic equality into society and governance."
+ je_tstc_lcr_warsaw_confederacy_2_status: "Promoting egalitarian principles alongside religious tolerance."
+ je_tstc_lcr_warsaw_confederacy_2_completed_desc: "Egalitarian reforms have strengthened trust between Catholic, Orthodox, Protestant, and Jewish communities."
+
+ je_tstc_lcr_warsaw_confederacy_3: "Warsaw Confederacy (Tier III)"
+ je_tstc_lcr_warsaw_confederacy_3_reason: "To forge a lasting union of diverse faiths, the state must guarantee complete separation of church and state alongside universal human rights."
+ je_tstc_lcr_warsaw_confederacy_3_status: "Enshrining total separation of church and state and human rights."
+ je_tstc_lcr_warsaw_confederacy_3_completed_desc: "The legacy of the Warsaw Confederation is once again the law of the land, binding all faiths in mutual civic loyalty."
+
+ je_tstc_lcr_warsaw_confederacy_4: "Warsaw Confederacy (Tier IV)"
+ je_tstc_lcr_warsaw_confederacy_4_reason: "Religious liberty and interfaith harmony stand unchallenged as a cornerstone of the Commonwealth."
+ je_tstc_lcr_warsaw_confederacy_4_status: "Maximum Tier Reached — Warsaw Confederacy fully restored."

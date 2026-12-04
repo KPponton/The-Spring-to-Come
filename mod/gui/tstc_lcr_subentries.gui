@@ -1,0 +1,32 @@
+flowcontainer = {
+	name = "tstc_lcr_subentries_widget"
+	direction = vertical
+	parentanchor = hcenter
+	minimumsize = { 540 -1 }
+	spacing = 6
+	margin_top = 8
+	margin_bottom = 8
+	ignoreinvisible = yes
+
+	textbox = {
+		autoresize = yes
+		align = left|nobaseline
+		default_format = "#title"
+		margin_left = 4
+		margin_bottom = 4
+		text = "je_tstc_lcr_subentries_header"
+	}
+
+	flowcontainer = {
+		direction = vertical
+		spacing = 6
+		ignoreinvisible = yes
+		datamodel = "[AccessPlayer.AccessActiveJournalEntries]"
+
+		item = {
+			journal_entry = {
+				visible = "[Or(Or(Or(EqualTo_string(JournalEntry.GetType.GetKey, 'je_tstc_lcr_polin_1'), EqualTo_string(JournalEntry.GetType.GetKey, 'je_tstc_lcr_polin_2')), Or(EqualTo_string(JournalEntry.GetType.GetKey, 'je_tstc_lcr_polin_3'), EqualTo_string(JournalEntry.GetType.GetKey, 'je_tstc_lcr_polin_4'))), Or(Or(EqualTo_string(JournalEntry.GetType.GetKey, 'je_tstc_lcr_warsaw_confederacy_1'), EqualTo_string(JournalEntry.GetType.GetKey, 'je_tstc_lcr_warsaw_confederacy_2')), Or(EqualTo_string(JournalEntry.GetType.GetKey, 'je_tstc_lcr_warsaw_confederacy_3'), EqualTo_string(JournalEntry.GetType.GetKey, 'je_tstc_lcr_warsaw_confederacy_4'))))]"
+			}
+		}
+	}
+}

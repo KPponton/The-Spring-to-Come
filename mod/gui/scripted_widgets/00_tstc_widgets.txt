@@ -1,0 +1,1 @@
+﻿gui/tstc_lcr_subentries.gui = tstc_lcr_subentries_widget

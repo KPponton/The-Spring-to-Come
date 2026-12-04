@@ -1,0 +1,366 @@
+﻿############################################################
+# LEGACY OF THE CROWNED REPUBLIC — GŁÓWNY WPIS (OVERVIEW)
+############################################################
+
+je_tstc_lcr_overview = {
+	icon = "gfx/interface/icons/event_icons/event_scales.dds"
+	group = je_group_tstc_legacy_crowned_republic
+	weight = 100
+	should_be_pinned_by_default = yes
+	should_be_pinned_by_default_uninvolved_or_context = yes
+
+	widget = {
+		gui = "gui/tstc_lcr_subentries.gui"
+		name = "tstc_lcr_subentries_widget"
+		container = "custom_widget_container_2"
+	}
+
+	is_shown_when_inactive = {
+		country_has_primary_culture = cu:polish
+	}
+
+	possible = {
+		always = yes
+	}
+
+	immediate = {
+		if = {
+			limit = { NOT = { has_variable = tstc_polin_tier } }
+			set_variable = { name = tstc_polin_tier value = 1 }
+		}
+		if = {
+			limit = { NOT = { has_variable = tstc_warsaw_confederacy_tier } }
+			set_variable = { name = tstc_warsaw_confederacy_tier value = 1 }
+		}
+		if = {
+			limit = { NOT = { has_variable = tstc_lcr_steps_completed } }
+			set_variable = { name = tstc_lcr_steps_completed value = 0 }
+		}
+
+		if = {
+			limit = {
+				NOT = { has_journal_entry = je_tstc_lcr_polin_1 }
+				var:tstc_polin_tier = 1
+			}
+			add_journal_entry = { type = je_tstc_lcr_polin_1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_journal_entry = je_tstc_lcr_warsaw_confederacy_1 }
+				var:tstc_warsaw_confederacy_tier = 1
+			}
+			add_journal_entry = { type = je_tstc_lcr_warsaw_confederacy_1 }
+		}
+	}
+
+	current_value = {
+		value = var:tstc_lcr_steps_completed
+	}
+
+	goal_add_value = {
+		value = 6
+	}
+
+	progressbar = yes
+
+	outcome = {
+		header = je_tstc_lcr_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_tstc_lcr_overview_completed_desc
+
+		trigger = {
+			custom_tooltip = {
+				text = je_tstc_lcr_both_pillars_tier_4_tt
+				var:tstc_polin_tier >= 4
+				var:tstc_warsaw_confederacy_tier >= 4
+			}
+		}
+
+		effect = {
+			set_variable = tstc_lcr_restored
+			add_modifier = {
+				name = tstc_lcr_restored_mod
+			}
+		}
+	}
+}
+
+############################################################
+# FILAR 1: POLIN (TIERS I - IV)
+############################################################
+
+je_tstc_lcr_polin_1 = {
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+	group = je_group_tstc_legacy_crowned_republic
+	weight = 95
+	should_be_pinned_by_default = no
+
+	is_shown_when_inactive = { always = no }
+	possible = { always = yes }
+
+	modifiers_while_active = {
+		tstc_polin_tier_1_mod
+	}
+
+	outcome = {
+		header = je_tstc_pillar_advance_header
+		effect_header = je_tstc_pillar_advance_effect_header
+		color = "gold_positive"
+		conclusion_desc = je_tstc_lcr_polin_1_completed_desc
+
+		trigger = {
+			NOT = { has_law_or_variant = law_type:law_ethnostate }
+			NOT = { has_law_or_variant = law_type:law_national_supremacy }
+			institution_investment_level = {
+				institution = institution_schools
+				value >= 1
+			}
+		}
+
+		effect = {
+			set_variable = { name = tstc_polin_tier value = 2 }
+			change_variable = { name = tstc_lcr_steps_completed add = 1 }
+			add_journal_entry = { type = je_tstc_lcr_polin_2 }
+			show_as_tooltip = {
+				add_modifier = { name = tstc_polin_tier_2_mod }
+			}
+		}
+	}
+}
+
+je_tstc_lcr_polin_2 = {
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+	group = je_group_tstc_legacy_crowned_republic
+	weight = 95
+	should_be_pinned_by_default = no
+
+	is_shown_when_inactive = { always = no }
+	possible = { always = yes }
+
+	modifiers_while_active = {
+		tstc_polin_tier_2_mod
+	}
+
+	outcome = {
+		header = je_tstc_pillar_advance_header
+		effect_header = je_tstc_pillar_advance_effect_header
+		color = "gold_positive"
+		conclusion_desc = je_tstc_lcr_polin_2_completed_desc
+
+		trigger = {
+			OR = {
+				has_law_or_variant = law_type:law_cultural_exclusion
+				has_law_or_variant = law_type:law_multicultural
+			}
+			institution_investment_level = {
+				institution = institution_schools
+				value >= 2
+			}
+		}
+
+		effect = {
+			set_variable = { name = tstc_polin_tier value = 3 }
+			change_variable = { name = tstc_lcr_steps_completed add = 1 }
+			add_journal_entry = { type = je_tstc_lcr_polin_3 }
+			show_as_tooltip = {
+				add_modifier = { name = tstc_polin_tier_3_mod }
+			}
+		}
+	}
+}
+
+je_tstc_lcr_polin_3 = {
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+	group = je_group_tstc_legacy_crowned_republic
+	weight = 95
+	should_be_pinned_by_default = no
+
+	is_shown_when_inactive = { always = no }
+	possible = { always = yes }
+
+	modifiers_while_active = {
+		tstc_polin_tier_3_mod
+	}
+
+	outcome = {
+		header = je_tstc_pillar_advance_header
+		effect_header = je_tstc_pillar_advance_effect_header
+		color = "gold_positive"
+		conclusion_desc = je_tstc_lcr_polin_3_completed_desc
+
+		trigger = {
+			has_law_or_variant = law_type:law_multicultural
+			institution_investment_level = {
+				institution = institution_schools
+				value >= 3
+			}
+		}
+
+		effect = {
+			set_variable = { name = tstc_polin_tier value = 4 }
+			change_variable = { name = tstc_lcr_steps_completed add = 1 }
+			add_journal_entry = { type = je_tstc_lcr_polin_4 }
+			show_as_tooltip = {
+				add_modifier = { name = tstc_polin_tier_4_mod }
+			}
+		}
+	}
+}
+
+je_tstc_lcr_polin_4 = {
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+	group = je_group_tstc_legacy_crowned_republic
+	weight = 95
+	should_be_pinned_by_default = no
+
+	is_shown_when_inactive = { always = no }
+	possible = { always = yes }
+
+	modifiers_while_active = {
+		tstc_polin_tier_4_mod
+	}
+
+	outcome = {
+		flags = { hidden invalid_outcome }
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = { always = no }
+		effect = {}
+	}
+}
+
+############################################################
+# FILAR 2: WARSAW CONFEDERACY (TIERS I - IV)
+############################################################
+
+je_tstc_lcr_warsaw_confederacy_1 = {
+	icon = "gfx/interface/icons/event_icons/event_protest.dds"
+	group = je_group_tstc_legacy_crowned_republic
+	weight = 90
+	should_be_pinned_by_default = no
+
+	is_shown_when_inactive = { always = no }
+	possible = { always = yes }
+
+	modifiers_while_active = {
+		tstc_warsaw_confederacy_tier_1_mod
+	}
+
+	outcome = {
+		header = je_tstc_pillar_advance_header
+		effect_header = je_tstc_pillar_advance_effect_header
+		color = "gold_positive"
+		conclusion_desc = je_tstc_lcr_warsaw_confederacy_1_completed_desc
+
+		trigger = {
+			NOT = { has_law_or_variant = law_type:law_theocracy }
+			OR = {
+				has_law_or_variant = law_type:law_freedom_of_conscience
+				has_law_or_variant = law_type:law_total_separation
+			}
+		}
+
+		effect = {
+			set_variable = { name = tstc_warsaw_confederacy_tier value = 2 }
+			change_variable = { name = tstc_lcr_steps_completed add = 1 }
+			add_journal_entry = { type = je_tstc_lcr_warsaw_confederacy_2 }
+			show_as_tooltip = {
+				add_modifier = { name = tstc_warsaw_confederacy_tier_2_mod }
+			}
+		}
+	}
+}
+
+je_tstc_lcr_warsaw_confederacy_2 = {
+	icon = "gfx/interface/icons/event_icons/event_protest.dds"
+	group = je_group_tstc_legacy_crowned_republic
+	weight = 90
+	should_be_pinned_by_default = no
+
+	is_shown_when_inactive = { always = no }
+	possible = { always = yes }
+
+	modifiers_while_active = {
+		tstc_warsaw_confederacy_tier_2_mod
+	}
+
+	outcome = {
+		header = je_tstc_pillar_advance_header
+		effect_header = je_tstc_pillar_advance_effect_header
+		color = "gold_positive"
+		conclusion_desc = je_tstc_lcr_warsaw_confederacy_2_completed_desc
+
+		trigger = {
+			OR = {
+				has_law_or_variant = law_type:law_freedom_of_conscience
+				has_law_or_variant = law_type:law_total_separation
+			}
+			has_technology_researched = egalitarianism
+		}
+
+		effect = {
+			set_variable = { name = tstc_warsaw_confederacy_tier value = 3 }
+			change_variable = { name = tstc_lcr_steps_completed add = 1 }
+			add_journal_entry = { type = je_tstc_lcr_warsaw_confederacy_3 }
+			show_as_tooltip = {
+				add_modifier = { name = tstc_warsaw_confederacy_tier_3_mod }
+			}
+		}
+	}
+}
+
+je_tstc_lcr_warsaw_confederacy_3 = {
+	icon = "gfx/interface/icons/event_icons/event_protest.dds"
+	group = je_group_tstc_legacy_crowned_republic
+	weight = 90
+	should_be_pinned_by_default = no
+
+	is_shown_when_inactive = { always = no }
+	possible = { always = yes }
+
+	modifiers_while_active = {
+		tstc_warsaw_confederacy_tier_3_mod
+	}
+
+	outcome = {
+		header = je_tstc_pillar_advance_header
+		effect_header = je_tstc_pillar_advance_effect_header
+		color = "gold_positive"
+		conclusion_desc = je_tstc_lcr_warsaw_confederacy_3_completed_desc
+
+		trigger = {
+			has_law_or_variant = law_type:law_total_separation
+			has_technology_researched = human_rights
+		}
+
+		effect = {
+			set_variable = { name = tstc_warsaw_confederacy_tier value = 4 }
+			change_variable = { name = tstc_lcr_steps_completed add = 1 }
+			add_journal_entry = { type = je_tstc_lcr_warsaw_confederacy_4 }
+			show_as_tooltip = {
+				add_modifier = { name = tstc_warsaw_confederacy_tier_4_mod }
+			}
+		}
+	}
+}
+
+je_tstc_lcr_warsaw_confederacy_4 = {
+	icon = "gfx/interface/icons/event_icons/event_protest.dds"
+	group = je_group_tstc_legacy_crowned_republic
+	weight = 90
+	should_be_pinned_by_default = no
+
+	is_shown_when_inactive = { always = no }
+	possible = { always = yes }
+
+	modifiers_while_active = {
+		tstc_warsaw_confederacy_tier_4_mod
+	}
+
+	outcome = {
+		flags = { hidden invalid_outcome }
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = { always = no }
+		effect = {}
+	}
+}

@@ -1,0 +1,64 @@
+﻿############################################################
+# LEGACY OF THE CROWNED REPUBLIC — STATIC MODIFIERS
+############################################################
+
+tstc_lcr_restored_mod = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_authority_mult = 0.15
+	country_prestige_mult = 0.15
+	country_legitimacy_base_add = 15
+}
+
+# === POLIN (TIERS I - IV) ===
+
+tstc_polin_tier_1_mod = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds"
+	country_loyalists_from_legitimacy_mult = 0.05
+}
+
+tstc_polin_tier_2_mod = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds"
+	country_loyalists_from_legitimacy_mult = 0.10
+	state_assimilation_mult = 0.10
+}
+
+tstc_polin_tier_3_mod = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds"
+	country_loyalists_from_legitimacy_mult = 0.15
+	state_assimilation_mult = 0.15
+	country_prestige_mult = 0.05
+}
+
+tstc_polin_tier_4_mod = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds"
+	country_loyalists_from_legitimacy_mult = 0.25
+	state_assimilation_mult = 0.25
+	country_prestige_mult = 0.10
+}
+
+# === WARSAW CONFEDERACY (TIERS I - IV) ===
+
+tstc_warsaw_confederacy_tier_1_mod = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_radicals_from_legitimacy_mult = -0.05
+}
+
+tstc_warsaw_confederacy_tier_2_mod = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_radicals_from_legitimacy_mult = -0.10
+	country_legitimacy_base_add = 5
+}
+
+tstc_warsaw_confederacy_tier_3_mod = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_radicals_from_legitimacy_mult = -0.15
+	country_legitimacy_base_add = 10
+	country_authority_mult = 0.05
+}
+
+tstc_warsaw_confederacy_tier_4_mod = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_radicals_from_legitimacy_mult = -0.25
+	country_legitimacy_base_add = 15
+	country_authority_mult = 0.10
+}

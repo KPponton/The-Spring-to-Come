@@ -1,0 +1,11 @@
+﻿COUNTRIES = {
+	c:POL = {
+		set_variable = { name = tstc_polin_tier value = 1 }
+		set_variable = { name = tstc_warsaw_confederacy_tier value = 1 }
+		set_variable = { name = tstc_lcr_steps_completed value = 0 }
+
+		add_journal_entry = { type = je_tstc_lcr_overview }
+		add_journal_entry = { type = je_tstc_lcr_polin_1 }
+		add_journal_entry = { type = je_tstc_lcr_warsaw_confederacy_1 }
+	}
+}
